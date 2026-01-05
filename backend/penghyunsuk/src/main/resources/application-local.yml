@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    driver-class-name: org.mariadb.jdbc.Driver
+    url: jdbc:mariadb://dev.macacolabs.site:3388/Peng
+    username: guin
+    password: guin
+  mail:
+    username: qkem1217@gmail.com
+    password: gycmtdrfobfbrieo
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jwt:
+  secret: "9f5351b9f1bd8fbe8fb3492bd235c9b316eed730bffe32b7975a16a1527c487c5083666d1693bcc3ef35fbd63815ee921949199375b64e0f4e40c24464363738"
+  expiration: 1800000
+  refresh-expiration: 1209600000
+
+weather:
+#  serviceKey: be0b1cb8a455018610ce2a1b7d52fe0256ffeb75cf0c1d08a7f28df200df597e # 이하경-인증
+  serviceKey: a207655624f95b51e6f65832d7f073810519fd182bb1fa36e3c8392e9fbd7326 # 이인재-인증
+  sht:
+    url: http://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getVilageFcst

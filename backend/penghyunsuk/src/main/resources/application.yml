@@ -1,0 +1,28 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+  application:
+    name: penghyunsuk
+  profiles:
+    active: local
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+      show-sql: false
+
+server:
+  port: 8080
+
+weather:
+  cache:
+    ttl-minutes: 10
+
+logging:
+  level:
+    root: info
